@@ -1,0 +1,102 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body styling */
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f9; /* light neutral background */
+}
+
+/* Calculator container */
+.calculator {
+    border-radius: 16px;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 360px;       /* wider calculator */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Make each row of buttons flex */
+.calculator div {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* Input/display */
+input {
+    width: 100%;
+    padding: 20px;
+    font-size: 36px;
+    text-align: right;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    background: #f0f0f0;
+    color: #333333;
+    cursor: default;
+}
+
+input::placeholder {
+    color: #888888;
+}
+
+/* Buttons common */
+button {
+    border: none;
+    width: 70px;       /* slightly bigger buttons for wider layout */
+    height: 70px;
+    margin: 8px;
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    color: #333333;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Button hover and click */
+button:hover {
+    background-color: #d5d5d5;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+    box-shadow: inset 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Operator buttons */
+.operator {
+    background-color: #f9a825; /* warm yellow accent */
+    color: #ffffff;
+}
+
+.operator:hover {
+    background-color: #f57f17;
+}
+
+/* Equal button */
+.equalBtn {
+    background-color: #1976d2; /* blue accent */
+    color: #ffffff;
+}
+
+.equalBtn:hover {
+    background-color: #1565c0;
+}
